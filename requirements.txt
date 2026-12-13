@@ -1,0 +1,21 @@
+
+# Frontend
+streamlit==1.66.1
+
+# Google Gemini API
+google-genai>=2.0.0,<3.0.0
+
+# Document Processing
+pypdf==6.18.1
+python-docx
+Pillow
+numpy
+
+# OCR
+easyocr
+
+# Text Chunking
+langchain-text-splitters==1.2.0
+
+# Environment Variables
+python-dotenv==1.2.1
