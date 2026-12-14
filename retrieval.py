@@ -1,17 +1,7 @@
 
 import numpy as np
 
-from google import genai
-from dotenv import load_dotenv
-import os
-
-
-# Load environment variables
-load_dotenv()
-
-API_KEY = os.getenv("GEMINI_API_KEY")
-
-client = genai.Client(api_key=API_KEY)
+from gemini_client import client
 
 EMBEDDING_MODEL = "gemini-embedding-001"
 

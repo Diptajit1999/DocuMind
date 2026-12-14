@@ -1,32 +1,4 @@
-
-import os
-
-from dotenv import load_dotenv
-from google import genai
-
-
-# --------------------------------
-# LOAD ENVIRONMENT VARIABLES
-# --------------------------------
-
-load_dotenv()
-
-API_KEY = os.getenv("GEMINI_API_KEY")
-
-if not API_KEY:
-    raise ValueError(
-        "GEMINI_API_KEY not found. Check your .env file."
-    )
-
-
-# --------------------------------
-# INITIALIZE GEMINI CLIENT
-# --------------------------------
-
-client = genai.Client(
-    api_key=API_KEY
-)
-
+from gemini_client import client
 
 # --------------------------------
 # EMBEDDING MODEL
